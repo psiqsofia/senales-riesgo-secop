@@ -1,0 +1,5 @@
+﻿senal,tipo,contratos,pct_del_total,denominador
+Señal 1: contratación directa (entidades en alerta),Señal SATI,23980,0.101799,235562
+Señal 2: supera la anualidad,Señal SATI,104763,0.444736,235562
+Señal 3: contratos simultáneos,Señal SATI,42194,0.179121,235562
+Marca de anomalía del modelo,Modelo (no es señal del SATI),11709,0.049707,235562
