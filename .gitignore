@@ -1,0 +1,12 @@
+# Datos: no se suben (tamaño y datos personales de contratistas)
+data/*
+!data/README.md
+!data/externas_verificadas.csv
+salidas/
+figuras/
+*.csv
+!resultados/**/*.csv
+!data/externas_verificadas.csv
+*.pbix
+__pycache__/
+.ipynb_checkpoints/
