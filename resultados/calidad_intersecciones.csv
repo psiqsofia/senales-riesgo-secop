@@ -1,0 +1,9 @@
+﻿,sin_fecha_firma,sin_fecha_inicio,sin_fecha_fin,proveedor_no_identificado,valor_cero,valor_ausente,fin_anterior_al_inicio,plazo_mayor_3650_dias
+sin_fecha_firma,1.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+sin_fecha_inicio,0.0,673.0,0.0,7.0,95.0,0.0,0.0,0.0
+sin_fecha_fin,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+proveedor_no_identificado,0.0,7.0,0.0,485.0,12.0,0.0,0.0,0.0
+valor_cero,1.0,95.0,0.0,12.0,862.0,0.0,0.0,2.0
+valor_ausente,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fin_anterior_al_inicio,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0
+plazo_mayor_3650_dias,1.0,0.0,0.0,0.0,2.0,0.0,0.0,13.0

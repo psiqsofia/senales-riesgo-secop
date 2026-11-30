@@ -1,0 +1,61 @@
+﻿variable,origen,tipo,no_nulos,pct_faltante,n_unicos,valores_permitidos_o_rango,descripcion,unidad_o_tipo,uso_en_el_trabajo,tratamiento_de_faltantes
+Nombre Entidad,original,object,863243,0.0,212,—,Nombre de la entidad contratante tal como figura en SECOP II (con variantes de escritura).,texto,Identificador (no se usa para agrupar),Ver tabla de tratamiento de faltantes
+Nit Entidad,original,object,863243,0.0,156,—,"NIT de la entidad; se repite entre entidades distintas, por eso no se usa como llave.",texto/numérico,No usada,Ver tabla de tratamiento de faltantes
+Departamento,original,object,863243,0.0,1,Distrito Capital de Bogotá,Departamento de registro de la entidad (todas: Distrito Capital de Bogotá).,categórica,Filtro de la base,Ver tabla de tratamiento de faltantes
+Orden,original,object,863243,0.0,1,Territorial,Orden de la entidad (todas: Territorial).,categórica,No usada,Ver tabla de tratamiento de faltantes
+Sector,original,object,863243,0.0,22,Ambiente y Desarrollo Sostenible | Ciencia Tecnología | Cultura | Educación Nacional | Hacienda y Crédito Público | Inclusión Social y Reconciliación | Industria | Ley de Justicia | Minas y Energía | No aplica/No pertenece | Planeación | Relaciones Exteriores | Salud y Protección Social | Servicio P,Sector administrativo de la entidad.,categórica,Comparación y filtro del tablero,Ver tabla de tratamiento de faltantes
+Rama,original,object,863243,0.0,2,Corporación Autónoma | Ejecutivo,Rama del poder público a la que pertenece la entidad.,categórica,No usada,Ver tabla de tratamiento de faltantes
+Entidad Centralizada,original,object,863243,0.0,2,Centralizada | Descentralizada,Si la entidad es centralizada o descentralizada.,categórica,No usada,Ver tabla de tratamiento de faltantes
+ID Contrato,original,object,863243,0.0,863243,—,Identificador único del contrato en SECOP II.,texto,Unidad de análisis; llave,Ver tabla de tratamiento de faltantes
+Estado Contrato,original,object,863243,0.0,12,Aprobado | Borrador | Cancelado | Cerrado | En aprobación | En ejecución | Modificado | Prorrogado | Suspendido | cedido | enviado Proveedor | terminado,Estado del contrato en SECOP II.,categórica,Variante de la señal 3 (cancelados),Ver tabla de tratamiento de faltantes
+Codigo de Categoria Principal,original,object,863243,0.0,5013,—,Código UNSPSC de la categoría principal del objeto.,texto,No usada,Ver tabla de tratamiento de faltantes
+Descripcion del Proceso,original,object,863243,0.0,368774,—,Descripción del objeto del proceso (texto libre).,texto,Revisión documental,Ver tabla de tratamiento de faltantes
+Tipo de Contrato,original,object,863243,0.0,23,Acuerdo de cooperación | Arrendamiento de inmuebles | Arrendamiento de muebles | Asociación Público Privada | Comisión | Comodato | Compraventa | Concesión | Consultoría | Decreto 092 de 2017 | Interventoría | Negocio fiduciario | No Definido | No Especificado | Obra | Operaciones de Crédito Público,"Tipo de contrato (prestación de servicios, obra, suministro, etc.).",categórica,Descriptivo,Ver tabla de tratamiento de faltantes
+Modalidad de Contratacion,original,object,863243,0.0,14,Concurso de méritos abierto | Concurso de méritos con precalificación | Contratación Directa (con ofertas) | Contratación directa | Contratación régimen especial | Contratación régimen especial (con ofertas) | Enajenación de bienes con sobre cerrado | Enajenación de bienes con subasta | Licitación p,Modalidad o categoría operativa de SECOP II; no coincide uno a uno con las modalidades legales.,categórica,Señal 1,Ver tabla de tratamiento de faltantes
+Justificacion Modalidad de Contratacion,original,object,863243,0.0,39,—,Causal o justificación de la modalidad.,texto,Identificación de interadministrativos,Ver tabla de tratamiento de faltantes
+Fecha de Firma,original,datetime64[ns],789857,8.501198387939434,3090,2017-03-27 00:00:00 a 2026-09-17 00:00:00,Fecha de firma del contrato (mes/día/año).,fecha,Fecha de referencia (principal),Ver tabla de tratamiento de faltantes
+Fecha de Inicio del Contrato,original,datetime64[ns],795249,7.8765770472508905,3218,2002-06-22 00:00:00 a 2028-01-10 00:00:00,Fecha de inicio de ejecución.,fecha,Fecha de referencia (alterna); señales 2 y 3,Ver tabla de tratamiento de faltantes
+Fecha de Fin del Contrato,original,datetime64[ns],852168,1.2829527722784893,4461,2002-10-15 00:00:00 a 2076-04-02 00:00:00,Fecha de finalización pactada.,fecha,Señales 2 y 3; plazo,Ver tabla de tratamiento de faltantes
+TipoDocProveedor,original,object,863243,0.0,10,Cédula de Ciudadanía | Cédula de Extranjería | NIT | No Definido | Otro | Pasaporte | Permiso especial de permanencia | Permiso por Protección Temporal | Registro Civil | Tarjeta de Identidad,"Tipo de documento del proveedor (cédula, NIT, etc.).",categórica,Separación natural / jurídica,Ver tabla de tratamiento de faltantes
+Documento Proveedor,original,object,863240,0.0003475267103237443,202360,—,Documento de identificación del proveedor. Dato personal cuando es cédula: no se publica.,texto,Señal 3; modelo,Ver tabla de tratamiento de faltantes
+Proveedor Adjudicado,original,object,863238,0.0005792111838729072,203691,—,Nombre del proveedor. Dato personal cuando es persona natural: no se publica.,texto,No usada,Ver tabla de tratamiento de faltantes
+Es Grupo,original,object,863243,0.0,2,No | Si,Si el proveedor es un grupo (consorcio o unión temporal).,categórica,No usada,Ver tabla de tratamiento de faltantes
+Es Pyme,original,object,863243,0.0,2,No | Si,Si el proveedor es pyme.,categórica,Variante del modelo,Ver tabla de tratamiento de faltantes
+Habilita Pago Adelantado,original,object,863243,0.0,3,No | No Definido | Si,Si el contrato habilita pago adelantado.,categórica,Variante del modelo,Ver tabla de tratamiento de faltantes
+Liquidación,original,object,863243,0.0,2,No | Si,Si el contrato requiere liquidación.,categórica,Variante del modelo,Ver tabla de tratamiento de faltantes
+Obligación Ambiental,original,object,863243,0.0,2,No | Si,Si el contrato tiene obligación ambiental.,categórica,No usada,Ver tabla de tratamiento de faltantes
+Obligaciones Postconsumo,original,object,863243,0.0,2,No | Si,Si tiene obligaciones posconsumo.,categórica,No usada,Ver tabla de tratamiento de faltantes
+Reversion,original,object,863243,0.0,2,No | Si,Si el contrato contempla reversión.,categórica,No usada,Ver tabla de tratamiento de faltantes
+Valor del Contrato,original,float64,863243,0.0,281528,0.0 a 4.3716827987018255e+18,Valor del contrato en pesos colombianos (COP).,numérica (COP),Modelo; descriptivos,Ver tabla de tratamiento de faltantes
+EsPostConflicto,original,object,863243,0.0,2,No | Si,Si el contrato está asociado al posconflicto.,categórica,No usada,Ver tabla de tratamiento de faltantes
+URLProceso,original,object,863243,0.0,678664,—,Enlace al proceso en SECOP II; permite integrar la base de procesos (señal de único proponente).,texto (URL),Revisión documental; trabajo futuro,Ver tabla de tratamiento de faltantes
+Dias adicionados,original,float64,863243,0.0,667,0.0 a 945.0,Días adicionados al plazo por modificaciones.,numérica (días),Variante del modelo,Ver tabla de tratamiento de faltantes
+Puntos del Acuerdo,original,object,863243,0.0,6,ImplementacionVerificacionRefrendacion | No aplica | ReformaRuralIntegral | SolucionProblemaDrogas | TG | VictimasConflicto,Puntos del Acuerdo de Paz a los que se asocia el contrato.,texto,No usada,Ver tabla de tratamiento de faltantes
+Pilares del Acuerdo,original,object,863243,0.0,8,CapituloGenero | HDC | IAT | No aplica | OSPRUDS | PNISCUI | PNRRI | RICP,Pilares del Acuerdo de Paz a los que se asocia el contrato.,texto,No usada,Ver tabla de tratamiento de faltantes
+Nombre Representante Legal,original,object,863243,0.0,200550,—,Dato personal: no se usa ni se publica.,texto,No usada,Ver tabla de tratamiento de faltantes
+Nacionalidad Representante Legal,original,object,863243,0.0,53,—,Dato personal: no se usa.,categórica,No usada,Ver tabla de tratamiento de faltantes
+Tipo de Identificación Representante Legal,original,object,863243,0.0,10,Cédula de Ciudadanía | Cédula de Extranjería | NIT | Otro | Pasaporte | Permiso especial de permanencia | Permiso por Protección Temporal | Registro Civil | Sin Descripcion | Tarjeta de Identidad,Dato personal: no se usa.,categórica,No usada,Ver tabla de tratamiento de faltantes
+Identificación Representante Legal,original,object,863243,0.0,70705,—,Dato personal: no se usa ni se publica.,texto,No usada,Ver tabla de tratamiento de faltantes
+Género Representante Legal,original,object,863243,0.0,4,Hombre | Mujer | No Definido | Otro,Dato personal: no se usa.,categórica,No usada,Ver tabla de tratamiento de faltantes
+Ultima Actualizacion,original,object,596938,30.849366864254907,2953,—,Fecha de la última actualización del registro en SECOP II.,fecha,No usada,Ver tabla de tratamiento de faltantes
+Codigo Entidad,original,object,863243,0.0,212,—,Código único de la entidad en SECOP II; llave para identificar entidades.,numérico,Llave de entidad,Ver tabla de tratamiento de faltantes
+Codigo Proveedor,original,int64,863243,0.0,205373,0 a 737912659,Código del proveedor en SECOP II.,numérico,No usada,Ver tabla de tratamiento de faltantes
+Origen Recursos Detallado,original,object,863243,0.0,39,—,Origen detallado de los recursos del contrato.,categórica,No usada,Ver tabla de tratamiento de faltantes
+fecha_ref,derivada,datetime64[ns],235562,0.0,713,—,"Fecha de firma o, si falta, de inicio. Define el año del contrato.",fecha,Derivada,
+ref_por_inicio,derivada,bool,235562,0.0,2,—,1 si la fecha de referencia salió de la fecha de inicio por falta de firma.,binaria,Derivada,
+anio,derivada,float64,235562,0.0,2,—,Año de la fecha de referencia (2024 o 2025).,entero,Derivada,
+plazo_dias,derivada,float64,234889,0.28569973085642,1200,—,"Fin − inicio REAL, en días (vacío si no hay fecha de inicio). Define las fechas sospechosas (< 0 o > 3650).",entero (días),Derivada,
+plazo_modelo,derivada,float64,235562,0.0,1255,—,"Fin − inicio (o firma si falta el inicio), en días; se usa solo en el modelo de anomalías.",entero (días),Derivada,
+fecha_sospechosa,derivada,bool,235562,0.0,2,—,1 si el plazo es negativo o mayor a 10 años (error de datos; no se evalúa en las señales 2 y 3).,binaria,Derivada,
+fechas_ok,derivada,bool,235562,0.0,2,—,1 si el plazo es válido.,binaria,Derivada,
+es_directa,derivada,bool,235562,0.0,2,—,1 si la modalidad es «Contratación directa» exactamente.,binaria,Derivada,
+s1,derivada,int64,235562,0.0,2,—,Señal 1 (I1): contrato directo de una entidad en alerta (≥ P90 entre entidades con ≥ 30 contratos).,binaria,Derivada,
+s2,derivada,int64,235562,0.0,2,—,"Señal 2 (I2): año de fin posterior al año de referencia, con fechas válidas.",binaria,Derivada,
+s3,derivada,int64,235562,0.0,2,—,Señal 3 (I3): traslape con otro contrato del mismo contratista (definición en la metodología).,binaria,Derivada,
+n_senales,derivada,int64,235562,0.0,4,—,s1 + s2 + s3 (0 a 3).,entero,Derivada,
+puntaje,derivada,float64,235562,0.0,7,—,"2·s1 + 0,5·s2 + 1,5·s3 (0 a 4).",decimal,Derivada,
+anomalia_score,derivada,float64,234164,0.5934743294758917,145994,—,"Score continuo de Isolation Forest s(x,n) = 2^(−E[h(x)]/c(n)), en (0,1]; vacío si no es evaluable.",decimal,Derivada,
+es_anomalia,derivada,int64,235562,0.0,2,—,A: 1 si el score está en el 5 % superior de los evaluables.,binaria,Derivada,
+puntaje_total,derivada,float64,235562,0.0,10,—,"S = 2·I1 + 0,5·I2 + 1,5·I3 + 2·A (0 a 6).",decimal,Derivada,
+ranking,derivada,Int64,234700,0.3659333848413581,234700,—,Posición por S (desempate: score continuo y luego ID). Vacío para contratos de valor cero.,entero,Derivada,
+motivo,derivada,object,235562,0.0,16,—,Texto con las señales y la marca de anomalía que activó el contrato.,texto,Derivada,

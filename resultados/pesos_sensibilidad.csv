@@ -1,0 +1,10 @@
+﻿escenario,top100_comunes_con_base,top1000_comunes_con_base,spearman_con_base,empatados_en_el_corte_del_top100
+"Base (2,0 / 0,5 / 1,5 / 2,0)",100,1000,1.0,1
+Pesos iguales (1/1/1/1),100,589,0.9599527191594259,1
+"Solo reglas, pesos base (sin anomalía)",4,202,0.9180293084949092,1872
+"Solo reglas, pesos iguales",4,202,0.8853800135624581,1872
+"Anomalía con doble peso (4,0)",100,1000,0.9998774423851927,1
+"Anualidad con peso 1,0",100,1000,0.9996071979179978,1
+Anualidad con peso 0 (se excluye),76,997,0.848737674592143,1
+"Simultáneos con peso 0,5",100,995,0.9852487988470707,1
+"Contratación directa con peso 1,0",100,940,0.9918344786937192,1

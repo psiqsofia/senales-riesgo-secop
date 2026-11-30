@@ -1,0 +1,10 @@
+﻿problema,contratos,pct_del_total
+sin_fecha_firma,1,0.0004245166877509955
+sin_fecha_inicio,673,0.28569973085642
+sin_fecha_fin,0,0.0
+proveedor_no_identificado,485,0.2058905935592328
+valor_cero,862,0.3659333848413581
+valor_ausente,0,0.0
+fin_anterior_al_inicio,20,0.008490333755019909
+plazo_mayor_3650_dias,13,0.005518716940762941
+"UNIÓN (contratos con al menos un problema, sin doble conteo)",1939,0.8231378575491802

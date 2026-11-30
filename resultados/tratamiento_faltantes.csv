@@ -1,0 +1,5 @@
+﻿problema,contratos,señal 1,señal 2,señal 3,modelo y ranking
+Fecha de inicio ausente,673,Se evalúa normalmente (solo usa la modalidad),Se evalúa con la fecha de referencia y la de fin; el plazo no interviene,NO evaluable (exige fecha de inicio real),Se evalúa con el plazo calculado desde la firma
+Valor igual a cero,862,Se evalúa normalmente,Se evalúa normalmente,Se evalúa normalmente,Excluido del modelo y del ranking
+Proveedor no identificado,485,Se evalúa normalmente,Se evalúa normalmente,NO evaluable (no se agrupa como un solo contratista),Excluido del modelo
+Fechas incoherentes (fin < inicio o plazo > 10 años),33,Se evalúa normalmente,No se marca (no evaluable),NO evaluable,No evaluable (plazo no válido)
