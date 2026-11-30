@@ -1,11 +1,9 @@
 # Resultados exportados
 
-Tablas y reporte que respaldan las cifras del documento. **No contienen identificadores personales**: los contratistas aparecen con códigos anonimizados.
+Tablas y reporte que respaldan las cifras del documento, generados por `pipeline_secop.py`. No contienen identificadores personales: los contratistas aparecen con códigos anonimizados.
 
-Copiar aquí, desde la carpeta `salidas/` que genera el pipeline:
+- `reporte.md`: todas las cifras del capítulo de resultados.
+- Archivos `.csv` de esta carpeta: tablas de evaluación (sensibilidad de umbrales y pesos, robustez del modelo, escenarios territoriales, ranking del top 100, diccionario de variables e indicadores descartados).
+- `contratos_alertas.zip`: una fila por contrato con señales, puntaje, ranking y motivo (el CSV pesa 54 MB).
 
-- `reporte.md` — todas las cifras del capítulo de resultados.
-- `evaluacion/` — tablas de evaluación (sensibilidad de umbrales y pesos, robustez del modelo, escenarios territoriales, diccionario de variables, indicadores descartados).
-- `powerbi/` — solo `entidades_resumen.csv`, `senales_resumen.csv`, `dim_entidad.csv` y `verificacion_tablero.csv`.
-
-`powerbi/contratos_alertas.csv` no contiene datos personales (identificador de contrato, entidad, sector, modalidad, valor, plazo, señales, puntaje, ranking y motivo). Se incluye comprimido (`contratos_alertas.zip`, el CSV pesa 54 MB) y se regenera con el pipeline. No subir ningún archivo con documentos de identificación de contratistas.
+Todo se regenera con el pipeline; ver el README principal.
