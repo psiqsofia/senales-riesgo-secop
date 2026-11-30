@@ -6,9 +6,9 @@ Código del trabajo de grado «Prototipo analítico para la identificación y vi
 
 ## Qué hace
 1. Calcula tres señales con reglas explícitas, inspiradas en el SATI de Bogotá:
-   - **Señal 1** — contratación directa alta en la entidad (entidades con al menos 30 contratos y porcentaje de directa en el percentil 90 o más; se marcan sus contratos directos).
-   - **Señal 2** — el contrato supera la anualidad (termina en un año posterior al de la firma).
-   - **Señal 3** — contratos simultáneos del mismo contratista (traslape estricto, exige fecha de inicio real).
+   - **Señal 1** : contratación directa alta en la entidad (entidades con al menos 30 contratos y porcentaje de directa en el percentil 90 o más; se marcan sus contratos directos).
+   - **Señal 2** : el contrato supera la anualidad (termina en un año posterior al de la firma).
+   - **Señal 3** : contratos simultáneos del mismo contratista (traslape estricto, exige fecha de inicio real).
 2. Marca anomalías con Isolation Forest (200 árboles, contaminación 5 %, semilla 42) sobre valor (log), plazo, número de contratos del contratista y % de directa de la entidad.
 3. Calcula un puntaje transparente `S = 2·I1 + 0,5·I2 + 1,5·I3 + 2·A` y un ranking con desempate reproducible.
 4. Corre las pruebas de evaluación (sensibilidad de umbrales y pesos, robustez del modelo, comparación con LOF y con una regla robusta, escenarios territoriales, muestra para revisión documental).
